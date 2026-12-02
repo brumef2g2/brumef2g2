@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @brumef2g2
-- 👀 I’m interested in all thinks automation
+- 👀 I’m interested in all things automation
 - 🌱 I’m currently learning ci pipelines
 - 💞️ I’m looking to collaborate on cicd projects
 - 📫 How to reach me @ brume.oduaran@gmail.com
